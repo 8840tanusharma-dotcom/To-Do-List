@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Remove margins and padding */
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+/* List Items */
+ul li {
+  cursor: pointer;
+  position: relative;
+  padding: 14px 12px 14px 45px;
+
+  background: linear-gradient(135deg, #b2f0ea, #7ed6d4);
+  font-size: 18px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+
+  transition: 0.3s ease;
+  user-select: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+ul li:nth-child(odd) {
+  background: linear-gradient(135deg, #c9f7f2, #9be7e1);
+}
+
+/* Hover */
+ul li:hover {
+  background: linear-gradient(135deg, #6ccbc3, #50b8af);
+  color: white;
+}
+
+/* Checked Item */
+ul li.checked {
+  background: linear-gradient(135deg, #008080, #005a5a);
+  color: #fff;
+  text-decoration: line-through;
+}
+
+/* Checkmark */
+ul li.checked::before {
+  content: '';
+  position: absolute;
+  border-color: #fff;
+  border-style: solid;
+  border-width: 0 3px 3px 0;
+  top: 12px;
+  left: 18px;
+  transform: rotate(45deg);
+  height: 15px;
+  width: 8px;
+}
+
+/* Close Button */
+.close {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  padding: 5px 10px;
+  background: transparent;
+  border-radius: 50%;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.close:hover {
+  background-color: #008080;
+  color: white;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #009688, #00796b);
+  padding: 35px 40px;
+  color: white;
+  text-align: center;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Clearfix */
+.header:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Input */
+input {
+  margin: 0;
+  border: none;
+  border-radius: 10px 0 0 10px;
+  width: 70%;
+  padding: 12px;
+  float: left;
+  font-size: 16px;
+  outline: none;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Add Button */
+.addBtn {
+  padding: 12px;
+  width: 30%;
+  background: linear-gradient(135deg, #6cded5, #4ac7bd);
+  color: white;
+  float: left;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 0 10px 10px 0;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.addBtn:hover {
+  background: linear-gradient(135deg, #009688, #00796b);
+}
